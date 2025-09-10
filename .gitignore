@@ -1,0 +1,18 @@
+# Logs
+storage/logs/
+# Checkpoints
+storage/checkpoints/
+# Locks
+storage/locks/
+# Composer vendor
+vendor/
+# Node modules
+node_modules/
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+# Sensitive tokens
+storage/bling_oauth_tokens.json
+bling/config.php
