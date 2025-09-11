@@ -85,9 +85,20 @@ final class BlingClient {
 
     
     public function getOrders(array $params): array {
+        $page = (int)($params['page'] ?? 1);
+        $size = (int)($params['size'] ?? 50);
+        $orderBy = $this->cfg['order_by'] ?? 'updatedAt';
+        $orderDir = strtoupper((string)($this->cfg['order_dir'] ?? 'DESC'));
+
+        // Envia sinônimos para maior compatibilidade com a API
         $baseQuery = [
-            'page' => $params['page'] ?? 1,
-            'size' => $params['size'] ?? 50,
+            'page' => $page,
+            'pagina' => $page,
+            'size' => $size,
+            'limit' => $size,
+            'orderBy' => $orderBy,
+            'orderDirection' => $orderDir,
+            'sort' => $orderBy . ':' . $orderDir,
         ];
         if (!empty($params['updatedAfter'])) {
             $baseQuery['updatedAfter'] = $params['updatedAfter'];

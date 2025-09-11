@@ -72,6 +72,7 @@ $pagesRun = 0;
 $maxPages = (int)$cfg['max_pages_per_run'];
 $maxRuntime = (int)$cfg['max_runtime_seconds'];
 $maxTotalPages = (int)($cfg['max_total_pages'] ?? 0);
+$prevPageHash = null;
 
 logmsg("Iniciando fetch (page_size={$size}, max_pages_per_run={$maxPages}, updatedAfter=" . ($updatedAfter ?: 'NULL') . ").");
 
@@ -103,7 +104,25 @@ try {
         if (!empty($cfg['enable_list_filter_by_product'])) {
             $reqParams['productCodes'] = $cfg['product_codes_filter'] ?? [];
         }
-        $resp = $client->getOrders($reqParams);
+        $resp = null;
+        $listAttempt = 0;
+        while (true) {
+            $listAttempt++;
+            try {
+                $resp = $client->getOrders($reqParams);
+                break;
+            } catch (Throwable $e) {
+                $msg = $e->getMessage();
+                if (strpos($msg, '429') !== false || stripos($msg, 'TOO_MANY_REQUESTS') !== false) {
+                    $sleepMicros = (int)min(2000000, 300000 * $listAttempt);
+                    usleep($sleepMicros);
+                    if ($listAttempt < 6) { // até ~2s de espera
+                        continue;
+                    }
+                }
+                throw $e;
+            }
+        }
 
         $data = $resp['data'] ?? [];
         if (!is_array($data) || count($data) === 0) {
@@ -111,9 +130,17 @@ try {
             break;
         }
 
+        // Diagnóstico de duplicidade de página
+        $pageHash = md5(json_encode($data));
+        if ($prevPageHash !== null && $pageHash === $prevPageHash) {
+            logmsg("ATENÇÃO: Conteúdo idêntico ao da página anterior (p={$page}).");
+        }
+        $prevPageHash = $pageHash;
+
         if (!empty($cfg['save_summary_pages'])) {
             $filename = sprintf("%s/orders_page_%06d.json", $pagesDir, $page);
             file_put_contents($filename, json_encode($data, JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+            logmsg("SHA1 p{$page}: " . sha1(json_encode($data)));
             // Se algum arquivo foi salvo no diretório raiz por engano (run antigo), mova para pages
             foreach (glob($ordersDir . '/orders_page_*.json') ?: [] as $legacy) {
                 @rename($legacy, $pagesDir . '/' . basename($legacy));

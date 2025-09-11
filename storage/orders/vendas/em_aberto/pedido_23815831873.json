@@ -1,0 +1,221 @@
+{
+    "data": {
+        "id": 23815831873,
+        "numero": 33993,
+        "numeroLoja": "46886511",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5750,
+        "total": 5830.73,
+        "contato": {
+            "id": 17646994841,
+            "nome": "JULIANA RODRIGUES",
+            "tipoPessoa": "F",
+            "numeroDocumento": "33519974851"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "Assinando o Pedido de Venda, Você (Cliente) e o Avalista (abaixo qualificado) aceitam, expressamente, a venda nas condições aqui estabelecidas. \n1.\tDo Avalista. O Cliente apresenta como seu Avalista, nos termos da legislação civil brasileira, que também assina esse instrumento: \nNome Completo: \nCPF: \nEndereço de residência: \nE-mail:\nTelefone\/WhatsApp: \nData de Nascimento: \n2.\tDo Pagamento. O pagamento será realizado será realizado na forma, prazo e meio de pagamento dispostos no campo “Parcelas”.\n3.\tDo Título Executivo. O Cliente e o Avalista declaram expressamente o aceite de todas as duplicatas mercantis (boletos) emitidas para pagamento do pedido de venda, aceitando as expressamente como títulos executivos extrajudiciais.\n4.\tDa Inadimplência. A falta de pagamento de qualquer quantia devida, principal ou acessória, em seu estrito vencimento, obrigará o Cliente e seu Avalista ao pagamento de multa no percentual de 2% sobre o valor atualizado da parcela vencida e juros de mora de 1% ao mês pro rata die, tendo como índice de atualização monetária o INPC-IBGE. \na.\tIgualmente, a inadimplência de qualquer parcela, também, acarretará a imediata antecipação do vencimento das parcelas vincendas, tornando-se exigível todo o débito contra o Cliente e seu Avalista, sendo possível a tomada de qualquer medida executória, de protesto e negativação contra ambos (Cliente e Avalista), além da perda da garantia de produtos SDAMed. \n5.\tDa Entrega. A previsão para entrega do(s) produto(s) poderá(ão) sofrer alterações de acordo com a disponibilidade de estoque ou fluxo de importação\/fabricação deles.\n6.\tDa Destinação dos Produtos. Os produtos comercializados pela SDAMed são destinados exclusivamente ao uso veterinário, o uso em desconformidade com as instruções e orientações da SDAMED enseja a perda da garantia.\n7.\tDa Tolerância. Eventual tolerância ao descumprimento das condições aqui estipuladas será tido como ato de mera liberalidade, não se constituindo em precedente, novação ou renúncia a direitos.\n8.\tDa Declaração de Veracidade das Informações. O Cliente e Avalista declaram que as informações prestadas são verdadeiras e que, quando da venda para Pessoa Jurídica, o signatário possui poderes para representar a empresa, assumindo as implicações criminais e cíveis da prestação de informação falsa. \n9.\tDa Assinatura Eletrônica. As Partes, para todos os fins, reconhecem como válidas e com plena eficácia as assinaturas eletrônicas, na forma permitida pelo da Medida Provisória n.º 2.220-2\/01, com teor, valor e efeitos equivalentes àqueles efetuados presencialmente.\n10.\tDo Foro. Fica eleito o foro do endereço do Cliente para dirimir eventuais controvérsias.\n\nNº Pedido Loja: 46886511",
+        "observacoesInternas": "Pedido número : 17575999951257\n\nEmbalagem para Presente\nEmbalar os produtos: Não",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18562744247,
+                "codigo": "100810",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 5750,
+                "aliquotaIPI": 0,
+                "descricao": "SDA7 - Monitor Multiparamétrico Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 12790159094
+                },
+                "comissao": {
+                    "base": 0,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18438319490,
+                "dataVencimento": "2025-10-11",
+                "valor": 485.94,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319492,
+                "dataVencimento": "2025-11-10",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319494,
+                "dataVencimento": "2025-12-10",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319495,
+                "dataVencimento": "2026-01-09",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319496,
+                "dataVencimento": "2026-02-08",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319497,
+                "dataVencimento": "2026-03-10",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319499,
+                "dataVencimento": "2026-04-09",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319502,
+                "dataVencimento": "2026-05-09",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319503,
+                "dataVencimento": "2026-06-08",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319504,
+                "dataVencimento": "2026-07-08",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319505,
+                "dataVencimento": "2026-08-07",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18438319507,
+                "dataVencimento": "2026-09-06",
+                "valor": 485.89,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 80.73,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 2,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "JULIANA RODRIGUES",
+                "endereco": "Rua Fernando Costa",
+                "numero": "537",
+                "complemento": "",
+                "municipio": "São Miguel Arcanjo",
+                "uf": "SP",
+                "cep": "18230049",
+                "bairro": "Centro",
+                "nomePais": ""
+            },
+            "volumes": []
+        },
+        "vendedor": {
+            "id": 0
+        },
+        "intermediador": {
+            "cnpj": "21.345.139\/0001-47",
+            "nomeUsuario": "sdamed@sdamed.com"
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

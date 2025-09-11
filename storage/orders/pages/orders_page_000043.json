@@ -1,0 +1,2302 @@
+[
+    {
+        "id": 23815831873,
+        "numero": 33993,
+        "numeroLoja": "46886511",
+        "data": "2025-09-11",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5750,
+        "total": 5830.73,
+        "contato": {
+            "id": 17646994841,
+            "nome": "JULIANA RODRIGUES",
+            "tipoPessoa": "F",
+            "numeroDocumento": "335.199.748-51"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23815747027,
+        "numero": 33992,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 19500,
+        "total": 19500,
+        "contato": {
+            "id": 15879669825,
+            "nome": "TROPUS VET SOLUCOES VETERINARIAS LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "46.716.584\/0001-05"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814979406,
+        "numero": 33991,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 540,
+        "total": 584.78,
+        "contato": {
+            "id": 10952092393,
+            "nome": "UPA Animal Sete Lagoas LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "37.352.156\/0001-41"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814952025,
+        "numero": 33990,
+        "numeroLoja": "46880570",
+        "data": "2025-09-11",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3250,
+        "total": 3318.65,
+        "contato": {
+            "id": 17646831899,
+            "nome": "Veterinária Castelanea",
+            "tipoPessoa": "J",
+            "numeroDocumento": "51.673.330\/0001-89"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23814936844,
+        "numero": 33989,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4062.36,
+        "contato": {
+            "id": 17646824625,
+            "nome": "CLINICA VETERINARIA VETLIKE UNIPESSOAL LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "39.735.304\/0001-32"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814804787,
+        "numero": 33988,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 16080920715,
+            "nome": "IVAL D D ALVES JUNIOR SERVICOS",
+            "tipoPessoa": "J",
+            "numeroDocumento": "34.700.019\/0001-62"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814626619,
+        "numero": 33987,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 6829.78,
+        "total": 6829.78,
+        "contato": {
+            "id": 16279941862,
+            "nome": "ELIAS ANTONIO DE OLIVEIRA 11229368698",
+            "tipoPessoa": "J",
+            "numeroDocumento": "41.603.771\/0001-50"
+        },
+        "situacao": {
+            "id": 6221,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814557034,
+        "numero": 33986,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2000,
+        "total": 2000,
+        "contato": {
+            "id": 17215282578,
+            "nome": "4 Cats Brasil Hospital Veterinario Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "49.183.886\/0001-45"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814449517,
+        "numero": 33985,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5167.72,
+        "total": 5167.72,
+        "contato": {
+            "id": 17243993523,
+            "nome": "Isabela Cristina Almeida",
+            "tipoPessoa": "F",
+            "numeroDocumento": "498.252.098-44"
+        },
+        "situacao": {
+            "id": 6221,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23814390714,
+        "numero": 33984,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1500,
+        "total": 1500,
+        "contato": {
+            "id": 17613940817,
+            "nome": "MUSTTAFFA DE MELO SILVA",
+            "tipoPessoa": "F",
+            "numeroDocumento": "026.995.931-92"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23813757225,
+        "numero": 33983,
+        "numeroLoja": "",
+        "data": "2025-09-11",
+        "dataSaida": "2025-09-11",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 16875,
+        "total": 17036.49,
+        "contato": {
+            "id": 1362245079,
+            "nome": "Fundação Dom Aguirre",
+            "tipoPessoa": "J",
+            "numeroDocumento": "71.487.094\/0001-13"
+        },
+        "situacao": {
+            "id": 15,
+            "valor": 3
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809914583,
+        "numero": 33982,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 128,
+        "total": 128,
+        "contato": {
+            "id": 15613825856,
+            "nome": "MMH HOSPITAL VETERINARIO LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "43.918.125\/0001-08"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809903867,
+        "numero": 33981,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 208,
+        "total": 208,
+        "contato": {
+            "id": 15637152994,
+            "nome": "HOSPITAL VETERINARIO BRAZ LEME LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "43.530.839\/0001-44"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809652845,
+        "numero": 33980,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 12370,
+        "total": 12560,
+        "contato": {
+            "id": 16879688125,
+            "nome": "NEFROCLINVET CENTRO DE NEFROLOGIA E UROLOGIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "56.030.753\/0001-02"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809615570,
+        "numero": 33979,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 13160,
+        "total": 13413,
+        "contato": {
+            "id": 17644872338,
+            "nome": "Clínica Veterinária Specialità LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "46.283.927\/0001-87"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809424858,
+        "numero": 33978,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 15737437885,
+            "nome": "Thanize Jaekel Lopes",
+            "tipoPessoa": "F",
+            "numeroDocumento": "038.262.900-03"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809258321,
+        "numero": 33977,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 13800,
+        "total": 14168,
+        "contato": {
+            "id": 16015033056,
+            "nome": "Hospital Veterinário Planalto Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "05.361.889\/0001-56"
+        },
+        "situacao": {
+            "id": 21,
+            "valor": 10
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809036828,
+        "numero": 33976,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 217.08,
+        "total": 217.08,
+        "contato": {
+            "id": 15861569684,
+            "nome": "IBVET Cursos e Eventos",
+            "tipoPessoa": "J",
+            "numeroDocumento": "19.452.264\/0001-04"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23809019686,
+        "numero": 33975,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 6000,
+        "total": 6000,
+        "contato": {
+            "id": 1783479645,
+            "nome": "CARLOS ROBERTO ARAUJO DO NASCIMENTO",
+            "tipoPessoa": "F",
+            "numeroDocumento": "043.721.344-79"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808981344,
+        "numero": 33974,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2000,
+        "total": 2000,
+        "contato": {
+            "id": 16568688164,
+            "nome": "HOSPITAL VETERINARIO BOLSON LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "42.240.437\/0001-42"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808963590,
+        "numero": 33973,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 6500,
+        "total": 6500,
+        "contato": {
+            "id": 15861569684,
+            "nome": "IBVET Cursos e Eventos",
+            "tipoPessoa": "J",
+            "numeroDocumento": "19.452.264\/0001-04"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808756254,
+        "numero": 33972,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "2025-09-10",
+        "totalProdutos": 4927.6,
+        "total": 5074.6,
+        "contato": {
+            "id": 11035647864,
+            "nome": "Alan Rocha Monteiro",
+            "tipoPessoa": "F",
+            "numeroDocumento": "747.775.801-72"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808682436,
+        "numero": 33971,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 300,
+        "total": 318.5,
+        "contato": {
+            "id": 15744172863,
+            "nome": "4 CATS HOSPITAL VETERINARIO LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "28.419.249\/0001-55"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808659698,
+        "numero": 33970,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 6000,
+        "total": 6000,
+        "contato": {
+            "id": 15737437885,
+            "nome": "Thanize Jaekel Lopes",
+            "tipoPessoa": "F",
+            "numeroDocumento": "038.262.900-03"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808492433,
+        "numero": 33969,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3250,
+        "total": 3296.87,
+        "contato": {
+            "id": 17645262846,
+            "nome": "Karina Hatano",
+            "tipoPessoa": "F",
+            "numeroDocumento": "476.380.768-42"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808337365,
+        "numero": 33968,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "2025-09-10",
+        "totalProdutos": 7250,
+        "total": 7346.1,
+        "contato": {
+            "id": 17645209294,
+            "nome": "RENATA DE GODOY ZANI",
+            "tipoPessoa": "F",
+            "numeroDocumento": "337.391.688-70"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808113493,
+        "numero": 33967,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "2025-09-10",
+        "totalProdutos": 592.2,
+        "total": 645.2,
+        "contato": {
+            "id": 12293751129,
+            "nome": "CLINICA VETERINARIA SANTA HELENA CANY DO'R",
+            "tipoPessoa": "J",
+            "numeroDocumento": "39.695.486\/0001-65"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23808058814,
+        "numero": 33966,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 12800,
+        "total": 12976.9,
+        "contato": {
+            "id": 17645178888,
+            "nome": "Bianca Rodrigues Miranda",
+            "tipoPessoa": "F",
+            "numeroDocumento": "134.813.056-30"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23807121292,
+        "numero": 33965,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 10800,
+        "total": 11055.08,
+        "contato": {
+            "id": 16353084831,
+            "nome": "Mayane Mayara Oliveira da Costa",
+            "tipoPessoa": "F",
+            "numeroDocumento": "082.649.784-52"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23806754387,
+        "numero": 33964,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 74.4,
+        "total": 114.4,
+        "contato": {
+            "id": 16981189547,
+            "nome": "Thaís Toledo",
+            "tipoPessoa": "F",
+            "numeroDocumento": "095.070.496-22"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23806364544,
+        "numero": 33963,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 360,
+        "total": 391.67,
+        "contato": {
+            "id": 17365647107,
+            "nome": "Daniele Sampaio",
+            "tipoPessoa": "F",
+            "numeroDocumento": "023.598.887-14"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23806293064,
+        "numero": 33962,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4085,
+        "total": 4185.74,
+        "contato": {
+            "id": 15948945163,
+            "nome": "FERNANDA BAVARESCO LOPES CLINICA VETERINARIA EIRELI",
+            "tipoPessoa": "J",
+            "numeroDocumento": "22.767.901\/0001-46"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23806103224,
+        "numero": 33961,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3300,
+        "total": 3300,
+        "contato": {
+            "id": 17587430732,
+            "nome": "Clínica veterinária Animalia",
+            "tipoPessoa": "J",
+            "numeroDocumento": "47.304.601\/0001-51"
+        },
+        "situacao": {
+            "id": 7133,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805979562,
+        "numero": 33960,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 8170,
+        "total": 8304.39,
+        "contato": {
+            "id": 15690662900,
+            "nome": "Amorevet Clinica Veterinária LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "43.350.042\/0001-65"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805817247,
+        "numero": 33959,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4042,
+        "total": 4170,
+        "contato": {
+            "id": 17642595393,
+            "nome": "SR. GATO CLINICA VETERINARIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "57.840.010\/0001-52"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805721657,
+        "numero": 33958,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3000,
+        "total": 3000,
+        "contato": {
+            "id": 16526819302,
+            "nome": "TIVA VET VETERINARIA, LOCACAO DE EQUIPAMENTOS E TREINAMENTO",
+            "tipoPessoa": "J",
+            "numeroDocumento": "47.595.409\/0001-61"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805662189,
+        "numero": 33957,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1920,
+        "total": 1978.78,
+        "contato": {
+            "id": 17644643611,
+            "nome": "Cyntia Gripp Torres Silva",
+            "tipoPessoa": "F",
+            "numeroDocumento": "788.568.176-91"
+        },
+        "situacao": {
+            "id": 15,
+            "valor": 3
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805350716,
+        "numero": 33956,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "2025-09-10",
+        "totalProdutos": 2360,
+        "total": 2399.64,
+        "contato": {
+            "id": 17644536315,
+            "nome": "LUCATTI CLINICA VETERINARIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "35.562.970\/0001-65"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805122925,
+        "numero": 33955,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1164.54,
+        "total": 1194.96,
+        "contato": {
+            "id": 9476024109,
+            "nome": "CIRURVET COMERCIO DE MEDICAMENTO E PRODUTOS VET",
+            "tipoPessoa": "J",
+            "numeroDocumento": "42.640.266\/0001-49"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23805104273,
+        "numero": 33954,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1661.3,
+        "total": 1661.3,
+        "contato": {
+            "id": 15712445801,
+            "nome": "Ebramev Escola Brasileira de Medicina Veterinaria",
+            "tipoPessoa": "J",
+            "numeroDocumento": "44.493.441\/0001-48"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23804996061,
+        "numero": 33953,
+        "numeroLoja": "46873370",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5750,
+        "total": 5856,
+        "contato": {
+            "id": 17644544076,
+            "nome": "Márcia Preigschadt",
+            "tipoPessoa": "F",
+            "numeroDocumento": "033.850.360-97"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23804237907,
+        "numero": 33952,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 470.34,
+        "total": 470.34,
+        "contato": {
+            "id": 16679064147,
+            "nome": "VET BR CLÍNICA VETERINÁRIA E CURSOS",
+            "tipoPessoa": "J",
+            "numeroDocumento": "18.997.084\/0001-45"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23803977258,
+        "numero": 33951,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4087.5,
+        "contato": {
+            "id": 16736286011,
+            "nome": "PORTO DOS GATOS LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "33.735.132\/0001-10"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23803886856,
+        "numero": 33950,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 15940118832,
+            "nome": "Olivio Cândido da Silva Neto",
+            "tipoPessoa": "F",
+            "numeroDocumento": "046.486.824-67"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23801189577,
+        "numero": 33949,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 8797.5,
+        "total": 8897.5,
+        "contato": {
+            "id": 17095677411,
+            "nome": "Isabela Oliveira Freitas Santos",
+            "tipoPessoa": "F",
+            "numeroDocumento": "086.272.206-38"
+        },
+        "situacao": {
+            "id": 21,
+            "valor": 10
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23798581437,
+        "numero": 33948,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 34.1,
+        "total": 34.1,
+        "contato": {
+            "id": 17642554638,
+            "nome": "Paula Postali Ananias",
+            "tipoPessoa": "F",
+            "numeroDocumento": "045.359.459-00"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23798345531,
+        "numero": 33947,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4600,
+        "total": 4721,
+        "contato": {
+            "id": 17642655522,
+            "nome": "Rj Distribuidora de Racao e Estetica Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "36.905.557\/0001-19"
+        },
+        "situacao": {
+            "id": 21,
+            "valor": 10
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23798330733,
+        "numero": 33946,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2387.6,
+        "total": 2455.21,
+        "contato": {
+            "id": 17642647813,
+            "nome": "F. S. TEODORO CLINICA VETERINARIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "44.052.035\/0001-40"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23798264558,
+        "numero": 33945,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 16750755306,
+            "nome": "Luiza Dias de Souza",
+            "tipoPessoa": "F",
+            "numeroDocumento": "484.944.468-78"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23798095236,
+        "numero": 33944,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3637.8,
+        "total": 3790.99,
+        "contato": {
+            "id": 17629213227,
+            "nome": "Barbara Bettanin Gatti",
+            "tipoPessoa": "F",
+            "numeroDocumento": "856.420.290-53"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797983113,
+        "numero": 33943,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3384,
+        "total": 3461.25,
+        "contato": {
+            "id": 17642578432,
+            "nome": "Aline Catalano de Marins",
+            "tipoPessoa": "F",
+            "numeroDocumento": "368.461.228-69"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797889387,
+        "numero": 33942,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3384,
+        "total": 3446.36,
+        "contato": {
+            "id": 17642552461,
+            "nome": "Julio César Pascolaoti de Lima",
+            "tipoPessoa": "F",
+            "numeroDocumento": "353.611.718-08"
+        },
+        "situacao": {
+            "id": 15,
+            "valor": 3
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797698696,
+        "numero": 33941,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2000,
+        "total": 2000,
+        "contato": {
+            "id": 16283216004,
+            "nome": "MELATTI E OLIVEIRA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "11.298.739\/0001-48"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797660695,
+        "numero": 33940,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 8779.6,
+        "total": 8894.6,
+        "contato": {
+            "id": 17642463824,
+            "nome": "J.C.L. VETERINARIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "53.672.508\/0001-00"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797564046,
+        "numero": 33939,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2387.6,
+        "total": 2429.04,
+        "contato": {
+            "id": 17642456799,
+            "nome": "Davi Ferreira",
+            "tipoPessoa": "F",
+            "numeroDocumento": "236.782.298-08"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797476173,
+        "numero": 33938,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3933,
+        "total": 4063.64,
+        "contato": {
+            "id": 17642458320,
+            "nome": "LEIDIANNY S. DE OLIVEIRA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "26.272.579\/0001-35"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23797154629,
+        "numero": 33937,
+        "numeroLoja": "46862931",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 9750,
+        "total": 9943.81,
+        "contato": {
+            "id": 17642386812,
+            "nome": "SOCIEDADE EDUCACIONAL SARANDI LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "17.000.211\/0001-27"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23795903865,
+        "numero": 33936,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5137.5,
+        "total": 5244.5,
+        "contato": {
+            "id": 17642055504,
+            "nome": "LEAL CONSULTORIO CLINICO VETERINARIO LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "15.465.714\/0001-42"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23795609260,
+        "numero": 33935,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 7866,
+        "total": 7969,
+        "contato": {
+            "id": 3144451357,
+            "nome": "Pet Shop Marajoara",
+            "tipoPessoa": "J",
+            "numeroDocumento": "03.876.631\/0001-67"
+        },
+        "situacao": {
+            "id": 21,
+            "valor": 10
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794960789,
+        "numero": 33934,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5640,
+        "total": 5727,
+        "contato": {
+            "id": 15914981634,
+            "nome": "Gabriel de Amorim Marques",
+            "tipoPessoa": "F",
+            "numeroDocumento": "068.698.989-95"
+        },
+        "situacao": {
+            "id": 21,
+            "valor": 10
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794837081,
+        "numero": 33933,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 768,
+        "total": 768,
+        "contato": {
+            "id": 1210049685,
+            "nome": "SDAMED - SISTEMAS E DISPOSITIVOS AVANCADOS PARA MEDICINA LTD",
+            "tipoPessoa": "J",
+            "numeroDocumento": "09.382.518\/0001-01"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794799765,
+        "numero": 33932,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 7747.5,
+        "total": 7747.5,
+        "contato": {
+            "id": 1210049685,
+            "nome": "SDAMED - SISTEMAS E DISPOSITIVOS AVANCADOS PARA MEDICINA LTD",
+            "tipoPessoa": "J",
+            "numeroDocumento": "09.382.518\/0001-01"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794712381,
+        "numero": 33931,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 17500500552,
+            "nome": "ALBUQUERQUE PET SHOP LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "11.016.703\/0001-24"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794606467,
+        "numero": 33930,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 3544740790,
+            "nome": "SOCIEDADE CAMPINEIRA DE EDUCACAO E INSTRUCAO",
+            "tipoPessoa": "J",
+            "numeroDocumento": "46.020.301\/0004-20"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794512923,
+        "numero": 33929,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 400,
+        "total": 400,
+        "contato": {
+            "id": 10653693388,
+            "nome": "Danilo Sant Anna",
+            "tipoPessoa": "F",
+            "numeroDocumento": "318.182.498-47"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794467719,
+        "numero": 33928,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3600,
+        "total": 3708,
+        "contato": {
+            "id": 17641682063,
+            "nome": "Vinicius Chaves Silveira",
+            "tipoPessoa": "F",
+            "numeroDocumento": "046.825.933-31"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794313705,
+        "numero": 33927,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3510,
+        "total": 3613,
+        "contato": {
+            "id": 17585941929,
+            "nome": "Francieli Cristina Chaboli",
+            "tipoPessoa": "F",
+            "numeroDocumento": "342.810.778-04"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23794081352,
+        "numero": 33925,
+        "numeroLoja": "46853156",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 12800,
+        "total": 12976.39,
+        "contato": {
+            "id": 10217085641,
+            "nome": "Rudiero Tisott",
+            "tipoPessoa": "F",
+            "numeroDocumento": "006.717.500-70"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23793945823,
+        "numero": 33924,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 945,
+        "total": 1013.79,
+        "contato": {
+            "id": 11007161402,
+            "nome": "LABGLASS COMÉRCIO DE EQUIPAMENTOS PARA LAB",
+            "tipoPessoa": "J",
+            "numeroDocumento": "13.445.498\/0001-48"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23793456475,
+        "numero": 33923,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1010.15,
+        "total": 1010.15,
+        "contato": {
+            "id": 16654113940,
+            "nome": "Karlla Gomes de Figueiredo Bertotto",
+            "tipoPessoa": "F",
+            "numeroDocumento": "059.098.504-31"
+        },
+        "situacao": {
+            "id": 6221,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23791906343,
+        "numero": 33922,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5640,
+        "total": 5709,
+        "contato": {
+            "id": 16966647799,
+            "nome": "FEB - CUIDADOS E ESTETICA ANIMAL LTDA.",
+            "tipoPessoa": "J",
+            "numeroDocumento": "17.299.750\/0001-09"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23790644185,
+        "numero": 33921,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4079,
+        "contato": {
+            "id": 15948067068,
+            "nome": "CLINICA VETERINARIA LORENZET & PEROZZO LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "47.398.903\/0001-36"
+        },
+        "situacao": {
+            "id": 15,
+            "valor": 3
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23786869606,
+        "numero": 33920,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "2025-09-08",
+        "totalProdutos": 14720,
+        "total": 14720,
+        "contato": {
+            "id": 10938601973,
+            "nome": "Hospital Veterinario Sao Paulo LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "22.302.238\/0001-04"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23786473382,
+        "numero": 33919,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "2025-09-08",
+        "totalProdutos": 143.82,
+        "total": 163.74,
+        "contato": {
+            "id": 17639582702,
+            "nome": "HENRIQUE ZEFERINO CARELLI",
+            "tipoPessoa": "J",
+            "numeroDocumento": "56.950.133\/0001-83"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23785280829,
+        "numero": 33918,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4080,
+        "contato": {
+            "id": 17638722046,
+            "nome": "Leonardo Sauer",
+            "tipoPessoa": "F",
+            "numeroDocumento": "066.256.325-54"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23785248673,
+        "numero": 33917,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 17466152892,
+            "nome": "Francielli Mitsue Matsuda",
+            "tipoPessoa": "F",
+            "numeroDocumento": "262.367.688-70"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23785213071,
+        "numero": 33916,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4079.15,
+        "contato": {
+            "id": 17639325002,
+            "nome": "Pet Shop Bicho Livre Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "14.677.050\/0001-12"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23784944601,
+        "numero": 33915,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 17088655801,
+            "nome": "Ana Claudia Lopes da Gama Jerke",
+            "tipoPessoa": "F",
+            "numeroDocumento": "091.469.177-56"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23784891405,
+        "numero": 33914,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3800,
+        "total": 3877.25,
+        "contato": {
+            "id": 17639230082,
+            "nome": "JULYAN CESAR PRUDENTE DE OLIVEIRA ANDREO",
+            "tipoPessoa": "F",
+            "numeroDocumento": "342.604.968-67"
+        },
+        "situacao": {
+            "id": 15,
+            "valor": 3
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23783500143,
+        "numero": 33911,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 15661027862,
+            "nome": "FUNDACAO DE APOIO A TECNOLOGIA E CIENCIA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "89.252.431\/0001-59"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23783429807,
+        "numero": 33910,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 400,
+        "total": 400,
+        "contato": {
+            "id": 3754070534,
+            "nome": "Animal Health",
+            "tipoPessoa": "J",
+            "numeroDocumento": "64.993.371\/0001-02"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23783424281,
+        "numero": 33909,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 8795,
+        "total": 8909,
+        "contato": {
+            "id": 17633742238,
+            "nome": "CANAL & SIGNORINI CLINICA VETERINARIA LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "32.477.640\/0001-83"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23783306602,
+        "numero": 33908,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 400,
+        "total": 400,
+        "contato": {
+            "id": 16604831554,
+            "nome": "Stephanni Pimentel de Souza",
+            "tipoPessoa": "F",
+            "numeroDocumento": "439.621.448-03"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23783054855,
+        "numero": 33907,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "2025-09-08",
+        "totalProdutos": 3055,
+        "total": 3101.87,
+        "contato": {
+            "id": 17638750439,
+            "nome": "FENIX ALUGUEL DE EQUIPAMENTOS LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "50.230.327\/0001-28"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23781895142,
+        "numero": 33906,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 37.8,
+        "total": 49.67,
+        "contato": {
+            "id": 17091937996,
+            "nome": "Joyce Cristina Silva Serviços Veterinários",
+            "tipoPessoa": "J",
+            "numeroDocumento": "52.627.859\/0001-29"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23781645675,
+        "numero": 33905,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 400,
+        "total": 400,
+        "contato": {
+            "id": 17333553875,
+            "nome": "Laiza Rodrigues dos Santos",
+            "tipoPessoa": "F",
+            "numeroDocumento": "186.642.567-64"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23781396828,
+        "numero": 33904,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "2025-09-08",
+        "totalProdutos": 700,
+        "total": 728.06,
+        "contato": {
+            "id": 16582953417,
+            "nome": "CLINICA VETERINARIA ANIMAL VET COMER E SERV LTda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "44.116.728\/0001-59"
+        },
+        "situacao": {
+            "id": 12,
+            "valor": 2
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23780872145,
+        "numero": 33903,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 350,
+        "total": 350,
+        "contato": {
+            "id": 17600455108,
+            "nome": "CASA DA RACAO ATIVIDADES VETERINARIAS LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "24.447.853\/0001-34"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23779857757,
+        "numero": 33902,
+        "numeroLoja": "",
+        "data": "2025-09-08",
+        "dataSaida": "2025-09-08",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1000,
+        "total": 1000,
+        "contato": {
+            "id": 5748338174,
+            "nome": "APS Monteiro",
+            "tipoPessoa": "J",
+            "numeroDocumento": "20.465.893\/0001-58"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23774764588,
+        "numero": 33901,
+        "numeroLoja": "46834211",
+        "data": "2025-09-07",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 84,
+        "total": 99.21,
+        "contato": {
+            "id": 17091659641,
+            "nome": "Beatriz Andreolli",
+            "tipoPessoa": "F",
+            "numeroDocumento": "508.607.368-57"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23770534263,
+        "numero": 33900,
+        "numeroLoja": "46823715",
+        "data": "2025-09-06",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 526,
+        "total": 559.22,
+        "contato": {
+            "id": 13050052423,
+            "nome": "Glauce Mendes",
+            "tipoPessoa": "F",
+            "numeroDocumento": "259.580.178-37"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 204583650
+        }
+    },
+    {
+        "id": 23766179913,
+        "numero": 33899,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3100,
+        "total": 3100,
+        "contato": {
+            "id": 16760095074,
+            "nome": "Luiz Henrique dos Santos Lima",
+            "tipoPessoa": "F",
+            "numeroDocumento": "072.663.625-80"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765912188,
+        "numero": 33898,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 16925261013,
+            "nome": "Isabela Miranda",
+            "tipoPessoa": "F",
+            "numeroDocumento": "428.757.638-14"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765879182,
+        "numero": 33897,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 7750,
+        "total": 7750,
+        "contato": {
+            "id": 9440618513,
+            "nome": "Evolução Pet Com de Produtos Banho\/Tosa e Veteriná",
+            "tipoPessoa": "J",
+            "numeroDocumento": "11.395.850\/0001-52"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765785533,
+        "numero": 33896,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 15480,
+        "total": 15684,
+        "contato": {
+            "id": 17633736656,
+            "nome": "Adriano Barile Dora LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "03.038.597\/0001-51"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765465124,
+        "numero": 33895,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3900,
+        "total": 3982,
+        "contato": {
+            "id": 12680411911,
+            "nome": "V K Z BERNARDINO Clínica Veterinária Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "19.795.891\/0001-48"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765365233,
+        "numero": 33894,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4062.36,
+        "contato": {
+            "id": 16127576745,
+            "nome": "ANIMALE CENTRO MEDICO VETERINARIO LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "48.977.020\/0001-43"
+        },
+        "situacao": {
+            "id": 7664,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23765058756,
+        "numero": 33893,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 10850,
+        "total": 10959.8,
+        "contato": {
+            "id": 15253254484,
+            "nome": "Amanda Vitória Moyses",
+            "tipoPessoa": "F",
+            "numeroDocumento": "234.244.248-38"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23764972423,
+        "numero": 33892,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 262.5,
+        "total": 276.5,
+        "contato": {
+            "id": 15507967990,
+            "nome": "ANIMAL HEALTH TABOAO CAES E GATOS LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "42.492.543\/0001-13"
+        },
+        "situacao": {
+            "id": 453150,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    },
+    {
+        "id": 23764783378,
+        "numero": 33891,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3760,
+        "total": 3818,
+        "contato": {
+            "id": 17502804151,
+            "nome": "LoGatto Medicina Felina",
+            "tipoPessoa": "J",
+            "numeroDocumento": "43.405.798\/0001-64"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        }
+    }
+]
