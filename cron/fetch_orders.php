@@ -71,11 +71,16 @@ $size     = (int)$cfg['page_size'];
 $pagesRun = 0;
 $maxPages = (int)$cfg['max_pages_per_run'];
 $maxRuntime = (int)$cfg['max_runtime_seconds'];
+$maxTotalPages = (int)($cfg['max_total_pages'] ?? 0);
 
 logmsg("Iniciando fetch (page_size={$size}, max_pages_per_run={$maxPages}, updatedAfter=" . ($updatedAfter ?: 'NULL') . ").");
 
 try {
     while (true) {
+        if ($maxTotalPages > 0 && $page > $maxTotalPages) {
+            logmsg("Limite total de páginas atingido (max_total_pages={$maxTotalPages}).");
+            break;
+        }
         if ($maxPages > 0 && $pagesRun >= $maxPages) {
             logmsg("Limite de páginas por execução atingido ({$maxPages}).");
             break;

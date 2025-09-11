@@ -1,0 +1,117 @@
+{
+    "data": {
+        "id": 23809903867,
+        "numero": 33981,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "0000-00-00",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 208,
+        "total": 208,
+        "contato": {
+            "id": 15637152994,
+            "nome": "HOSPITAL VETERINARIO BRAZ LEME LTDA",
+            "tipoPessoa": "J",
+            "numeroDocumento": "43.530.839\/0001-44"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "PC - 005161 - necessário constar na NF \nHERBERTH SORIANO",
+        "observacoesInternas": "PC - 005161 - necessário constar na NF \n\nFrete isento\n\nAvisar quando for faturar o pedido para poder gerar o boleto com a data correta",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18560236968,
+                "codigo": "98758",
+                "unidade": "KIT",
+                "quantidade": 2,
+                "desconto": 20,
+                "valor": 104,
+                "aliquotaIPI": 0,
+                "descricao": "Kit Clipe\/Garra Tipo Jacaré (Alligator Clip) 5 unidades",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 3140381905
+                },
+                "comissao": {
+                    "base": 208,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18437740814,
+                "dataVencimento": "2025-10-10",
+                "valor": 208,
+                "observacoes": "Boleto Santander - á vista ",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15810748757,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 15596430870
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

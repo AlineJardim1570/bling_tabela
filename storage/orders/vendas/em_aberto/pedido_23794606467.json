@@ -1,0 +1,106 @@
+{
+    "data": {
+        "id": 23794606467,
+        "numero": 33930,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 4000,
+        "total": 4000,
+        "contato": {
+            "id": 3544740790,
+            "nome": "SOCIEDADE CAMPINEIRA DE EDUCACAO E INSTRUCAO",
+            "tipoPessoa": "J",
+            "numeroDocumento": "46.020.301\/0004-20"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "SDAMonitor 8 - S\/N JR151810CH103 LOTE 10\/2018\n\nOrdem de serviço - 4494",
+        "observacoesInternas": "",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18553203393,
+                "codigo": "830",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 4000,
+                "aliquotaIPI": 0,
+                "descricao": "REPARO - Monitor Multiparamétrico",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 1302902276
+                },
+                "comissao": {
+                    "base": 4000,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15808832675,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 12124327097
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

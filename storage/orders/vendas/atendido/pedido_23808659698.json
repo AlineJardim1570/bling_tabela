@@ -1,0 +1,106 @@
+{
+    "data": {
+        "id": 23808659698,
+        "numero": 33970,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 6000,
+        "total": 6000,
+        "contato": {
+            "id": 15737437885,
+            "nome": "Thanize Jaekel Lopes",
+            "tipoPessoa": "F",
+            "numeroDocumento": "038.262.900-03"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "Referente à Ordem de serviço - 4436",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18559629797,
+                "codigo": "101915",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 6000,
+                "aliquotaIPI": 0,
+                "descricao": "Módulo sensor de capnografia (EtCO2) microsidestream SDA-ETS1",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 15977221091
+                },
+                "comissao": {
+                    "base": 6000,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15810627357,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 3001702858
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

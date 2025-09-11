@@ -1,0 +1,213 @@
+{
+    "data": {
+        "id": 23805122925,
+        "numero": 33955,
+        "numeroLoja": "",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 1164.54,
+        "total": 1194.96,
+        "contato": {
+            "id": 9476024109,
+            "nome": "CIRURVET COMERCIO DE MEDICAMENTO E PRODUTOS VET",
+            "tipoPessoa": "J",
+            "numeroDocumento": "42.640.266\/0001-49"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18558033856,
+                "codigo": "102921",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 10,
+                "valor": 270.54,
+                "aliquotaIPI": 0,
+                "descricao": "Porta da Bomba de Infusão SDA10X - Completa",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16427352365
+                },
+                "comissao": {
+                    "base": 270.54,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18558528954,
+                "codigo": "100535",
+                "unidade": "UN",
+                "quantidade": 5,
+                "desconto": 50,
+                "valor": 150,
+                "aliquotaIPI": 0,
+                "descricao": "Esfigmomanômetro  Veterinário SDAMed  SDA-ES1",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 11044804781
+                },
+                "comissao": {
+                    "base": 750,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18558528955,
+                "codigo": "344",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 40,
+                "valor": 48,
+                "aliquotaIPI": 0,
+                "descricao": "Manguito veterinário SDAMed 01 via tamanho 1 - Reutilizável",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 2687569474
+                },
+                "comissao": {
+                    "base": 48,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18558528956,
+                "codigo": "345",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 40,
+                "valor": 48,
+                "aliquotaIPI": 0,
+                "descricao": "Manguito veterinário SDAMed 01 via tamanho 2 - Reutilizável",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 2687578657
+                },
+                "comissao": {
+                    "base": 48,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18558528957,
+                "codigo": "347",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 40,
+                "valor": 48,
+                "aliquotaIPI": 0,
+                "descricao": "Manguito veterinário SDAMed 01 via tamanho 4 - Reutilizável",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 2687594449
+                },
+                "comissao": {
+                    "base": 48,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18435603592,
+                "dataVencimento": "2025-09-15",
+                "valor": 270.54,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18435603593,
+                "dataVencimento": "2025-10-10",
+                "valor": 462.21,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18435603594,
+                "dataVencimento": "2025-11-10",
+                "valor": 462.21,
+                "observacoes": "",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 30.42,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15810271038,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 517051482
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

@@ -1,0 +1,284 @@
+{
+    "data": {
+        "id": 23797564046,
+        "numero": 33939,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 2387.6,
+        "total": 2429.04,
+        "contato": {
+            "id": 17642456799,
+            "nome": "Davi Ferreira",
+            "tipoPessoa": "F",
+            "numeroDocumento": "236.782.298-08"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "Assinando o Pedido de Venda, Você (Cliente) e o Avalista (abaixo qualificado) aceitam, expressamente, a venda nas condições aqui estabelecidas. \n1.\tDo Avalista. O Cliente apresenta como seu Avalista, nos termos da legislação civil brasileira, que também assina esse instrumento: \nNome Completo: \nCPF: \nEndereço de residência: \nE-mail:\nTelefone\/WhatsApp: \nData de Nascimento: \n2.\tDo Pagamento. O pagamento será realizado será realizado na forma, prazo e meio de pagamento dispostos no campo “Parcelas”.\n3.\tDo Título Executivo. O Cliente e o Avalista declaram expressamente o aceite de todas as duplicatas mercantis (boletos) emitidas para pagamento do pedido de venda, aceitando as expressamente como títulos executivos extrajudiciais.\n4.\tDa Inadimplência. A falta de pagamento de qualquer quantia devida, principal ou acessória, em seu estrito vencimento, obrigará o Cliente e seu Avalista ao pagamento de multa no percentual de 2% sobre o valor atualizado da parcela vencida e juros de mora de 1% ao mês pro rata die, tendo como índice de atualização monetária o INPC-IBGE. \na.\tIgualmente, a inadimplência de qualquer parcela, também, acarretará a imediata antecipação do vencimento das parcelas vincendas, tornando-se exigível todo o débito contra o Cliente e seu Avalista, sendo possível a tomada de qualquer medida executória, de protesto e negativação contra ambos (Cliente e Avalista), além da perda da garantia de produtos SDAMed. \n5.\tDa Entrega. A previsão para entrega do(s) produto(s) poderá(ão) sofrer alterações de acordo com a disponibilidade de estoque ou fluxo de importação\/fabricação deles.\n6.\tDa Destinação dos Produtos. Os produtos comercializados pela SDAMed são destinados exclusivamente ao uso veterinário, o uso em desconformidade com as instruções e orientações da SDAMED enseja a perda da garantia.\n7.\tDa Tolerância. Eventual tolerância ao descumprimento das condições aqui estipuladas será tido como ato de mera liberalidade, não se constituindo em precedente, novação ou renúncia a direitos.\n8.\tDa Declaração de Veracidade das Informações. O Cliente e Avalista declaram que as informações prestadas são verdadeiras e que, quando da venda para Pessoa Jurídica, o signatário possui poderes para representar a empresa, assumindo as implicações criminais e cíveis da prestação de informação falsa. \n9.\tDa Assinatura Eletrônica. As Partes, para todos os fins, reconhecem como válidas e com plena eficácia as assinaturas eletrônicas, na forma permitida pelo da Medida Provisória n.º 2.220-2\/01, com teor, valor e efeitos equivalentes àqueles efetuados presencialmente.\n10.\tDo Foro. Fica eleito o foro do endereço do Cliente para dirimir eventuais controvérsias.",
+        "observacoesInternas": "",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18554651379,
+                "codigo": "193",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 8.06,
+                "valor": 1737.6,
+                "aliquotaIPI": 0,
+                "descricao": "DV610 - Doppler Vascular Portátil Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 445839357
+                },
+                "comissao": {
+                    "base": 1737.6,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18554651381,
+                "codigo": "349",
+                "unidade": "KIT",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 350,
+                "aliquotaIPI": 0,
+                "descricao": "Jogo com 05 Manguitos veterinários SDAMed de 01 via - Tamanhos: 1, 2, 3, 4 e 5 Reutilizáveis",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 3074720887
+                },
+                "comissao": {
+                    "base": 350,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18554651388,
+                "codigo": "100535",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 300,
+                "aliquotaIPI": 0,
+                "descricao": "Esfigmomanômetro  Veterinário SDAMed  SDA-ES1",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 11044804781
+                },
+                "comissao": {
+                    "base": 300,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18554651390,
+                "codigo": "102300",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 100,
+                "valor": 0,
+                "aliquotaIPI": 0,
+                "descricao": "Brinde - Necessaire SDAMed",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16089032932
+                },
+                "comissao": {
+                    "base": 0,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18431761573,
+                "dataVencimento": "2025-09-10",
+                "valor": 202.42,
+                "observacoes": "Pix entrada",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 7171746
+                }
+            },
+            {
+                "id": 18431761574,
+                "dataVencimento": "2025-10-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761575,
+                "dataVencimento": "2025-11-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761576,
+                "dataVencimento": "2025-12-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761577,
+                "dataVencimento": "2026-01-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761578,
+                "dataVencimento": "2026-02-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761579,
+                "dataVencimento": "2026-03-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761581,
+                "dataVencimento": "2026-04-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761582,
+                "dataVencimento": "2026-05-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761584,
+                "dataVencimento": "2026-06-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761585,
+                "dataVencimento": "2026-07-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18431761587,
+                "dataVencimento": "2026-08-09",
+                "valor": 202.42,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 41.44,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0.7,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15809213399,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 15596428300
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

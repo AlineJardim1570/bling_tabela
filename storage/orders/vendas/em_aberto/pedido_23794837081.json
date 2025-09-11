@@ -1,0 +1,144 @@
+{
+    "data": {
+        "id": 23794837081,
+        "numero": 33933,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 768,
+        "total": 768,
+        "contato": {
+            "id": 1210049685,
+            "nome": "SDAMED - SISTEMAS E DISPOSITIVOS AVANCADOS PARA MEDICINA LTD",
+            "tipoPessoa": "J",
+            "numeroDocumento": "09.382.518\/0001-01"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "COLOCAR EXTENSÃO\nBrindes para Feira\nNome: V Fórum Clínico de Laserterapia \nDatas: 12 a 14 de setembro de 2025 \nLoca:  Grand House Eventos | Sargento Bombeiro Assis Degrossoli Filho, 900 Fazenda Santa Candida - Campinas - SP\nResponsável: Glauco",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18553312647,
+                "codigo": "103239",
+                "unidade": "UN",
+                "quantidade": 100,
+                "desconto": 0,
+                "valor": 5.89,
+                "aliquotaIPI": 0,
+                "descricao": "Catalogo SDAMed 2025 v1.0",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16515063522
+                },
+                "comissao": {
+                    "base": 589,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18553312649,
+                "codigo": "98827",
+                "unidade": "UN",
+                "quantidade": 100,
+                "desconto": 0,
+                "valor": 1.79,
+                "aliquotaIPI": 0,
+                "descricao": "Brinde - Caneta SDAMed",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 4521724529
+                },
+                "comissao": {
+                    "base": 179,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18553312651,
+                "codigo": "103238",
+                "unidade": "UN",
+                "quantidade": 100,
+                "desconto": 0,
+                "valor": 0,
+                "aliquotaIPI": 0,
+                "descricao": "Flyer Laserterapia (SDA-LUMI)",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16515058132
+                },
+                "comissao": {
+                    "base": 0,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15808860616,
+                    "servico": "SDAMed entrega",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 15596260424
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

@@ -1,0 +1,117 @@
+{
+    "data": {
+        "id": 23804996061,
+        "numero": 33953,
+        "numeroLoja": "46873370",
+        "data": "2025-09-10",
+        "dataSaida": "2025-09-10",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 5750,
+        "total": 5856,
+        "contato": {
+            "id": 17644544076,
+            "nome": "Márcia Preigschadt",
+            "tipoPessoa": "F",
+            "numeroDocumento": "033.850.360-97"
+        },
+        "situacao": {
+            "id": 9,
+            "valor": 1
+        },
+        "loja": {
+            "id": 204583650
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "Assinando o Pedido de Venda, Você (Cliente) e o Avalista (abaixo qualificado) aceitam, expressamente, a venda nas condições aqui estabelecidas. \n1.\tDo Avalista. O Cliente apresenta como seu Avalista, nos termos da legislação civil brasileira, que também assina esse instrumento: \nNome Completo: \nCPF: \nEndereço de residência: \nE-mail:\nTelefone\/WhatsApp: \nData de Nascimento: \n2.\tDo Pagamento. O pagamento será realizado será realizado na forma, prazo e meio de pagamento dispostos no campo “Parcelas”.\n3.\tDo Título Executivo. O Cliente e o Avalista declaram expressamente o aceite de todas as duplicatas mercantis (boletos) emitidas para pagamento do pedido de venda, aceitando as expressamente como títulos executivos extrajudiciais.\n4.\tDa Inadimplência. A falta de pagamento de qualquer quantia devida, principal ou acessória, em seu estrito vencimento, obrigará o Cliente e seu Avalista ao pagamento de multa no percentual de 2% sobre o valor atualizado da parcela vencida e juros de mora de 1% ao mês pro rata die, tendo como índice de atualização monetária o INPC-IBGE. \na.\tIgualmente, a inadimplência de qualquer parcela, também, acarretará a imediata antecipação do vencimento das parcelas vincendas, tornando-se exigível todo o débito contra o Cliente e seu Avalista, sendo possível a tomada de qualquer medida executória, de protesto e negativação contra ambos (Cliente e Avalista), além da perda da garantia de produtos SDAMed. \n5.\tDa Entrega. A previsão para entrega do(s) produto(s) poderá(ão) sofrer alterações de acordo com a disponibilidade de estoque ou fluxo de importação\/fabricação deles.\n6.\tDa Destinação dos Produtos. Os produtos comercializados pela SDAMed são destinados exclusivamente ao uso veterinário, o uso em desconformidade com as instruções e orientações da SDAMED enseja a perda da garantia.\n7.\tDa Tolerância. Eventual tolerância ao descumprimento das condições aqui estipuladas será tido como ato de mera liberalidade, não se constituindo em precedente, novação ou renúncia a direitos.\n8.\tDa Declaração de Veracidade das Informações. O Cliente e Avalista declaram que as informações prestadas são verdadeiras e que, quando da venda para Pessoa Jurídica, o signatário possui poderes para representar a empresa, assumindo as implicações criminais e cíveis da prestação de informação falsa. \n9.\tDa Assinatura Eletrônica. As Partes, para todos os fins, reconhecem como válidas e com plena eficácia as assinaturas eletrônicas, na forma permitida pelo da Medida Provisória n.º 2.220-2\/01, com teor, valor e efeitos equivalentes àqueles efetuados presencialmente.\n10.\tDo Foro. Fica eleito o foro do endereço do Cliente para dirimir eventuais controvérsias.\n\nNº Pedido Loja: 46873370",
+        "observacoesInternas": "Pedido número : 17575083023420\n\nEmbalagem para Presente\nEmbalar os produtos: Não",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18558340494,
+                "codigo": "100810",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 5750,
+                "aliquotaIPI": 0,
+                "descricao": "SDA7 - Monitor Veterinário 7\" com interface de EtCO2",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 12790159094
+                },
+                "comissao": {
+                    "base": 5750,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18434856735,
+                "dataVencimento": "2025-09-12",
+                "valor": 5856,
+                "observacoes": "Cartão 10x",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 7538596
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 106,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 2,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "Márcia Preigschadt",
+                "endereco": "Rua Tamanday",
+                "numero": "369",
+                "complemento": "102",
+                "municipio": "Santa Maria",
+                "uf": "RS",
+                "cep": "97060540",
+                "bairro": "Nonoai",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15810338617,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 12857640609
+        },
+        "intermediador": {
+            "cnpj": "21.345.139\/0001-47",
+            "nomeUsuario": "sdamed@sdamed.com"
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "data": {
+        "id": 23766179913,
+        "numero": 33899,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3100,
+        "total": 3100,
+        "contato": {
+            "id": 16760095074,
+            "nome": "Luiz Henrique dos Santos Lima",
+            "tipoPessoa": "F",
+            "numeroDocumento": "072.663.625-80"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "Referente à Ordem de serviço - 4249",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18539821906,
+                "codigo": "102271",
+                "unidade": "Un",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 3100,
+                "aliquotaIPI": 0,
+                "descricao": "RESERVA- SDA-AQC1 - Sistema de controle de hipotermia por aquecimento de água",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16079915821
+                },
+                "comissao": {
+                    "base": 3100,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15804982114,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 12124327097
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

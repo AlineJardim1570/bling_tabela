@@ -1,0 +1,106 @@
+{
+    "data": {
+        "id": 23794799765,
+        "numero": 33932,
+        "numeroLoja": "",
+        "data": "2025-09-09",
+        "dataSaida": "2025-09-09",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 7747.5,
+        "total": 7747.5,
+        "contato": {
+            "id": 1210049685,
+            "nome": "SDAMED - SISTEMAS E DISPOSITIVOS AVANCADOS PARA MEDICINA LTD",
+            "tipoPessoa": "J",
+            "numeroDocumento": "09.382.518\/0001-01"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "Equipamento para demonstração em feira\nNome: V Fórum Clínico de Laserterapia \nDatas: 12 a 14 de setembro de 2025 \nLoca:  Grand House Eventos | Sargento Bombeiro Assis Degrossoli Filho, 900 Fazenda Santa Candida - Campinas - SP\nResponsável: Glauco",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18553294452,
+                "codigo": "102876",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 75,
+                "valor": 7747.5,
+                "aliquotaIPI": 0,
+                "descricao": "SDA Lumi - Aparelho de Fotobiomodulação Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16404528412
+                },
+                "comissao": {
+                    "base": 7747.5,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 0,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15808855712,
+                    "servico": "SDAMed entrega",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 15596260424
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

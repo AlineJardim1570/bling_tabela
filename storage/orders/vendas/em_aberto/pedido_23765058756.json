@@ -1,0 +1,226 @@
+{
+    "data": {
+        "id": 23765058756,
+        "numero": 33893,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 10850,
+        "total": 10959.8,
+        "contato": {
+            "id": 15253254484,
+            "nome": "Amanda Vitória Moyses",
+            "tipoPessoa": "F",
+            "numeroDocumento": "234.244.248-38"
+        },
+        "situacao": {
+            "id": 6,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "Assinando o Pedido de Venda, Você (Cliente) e o Avalista (abaixo qualificado) aceitam, expressamente, a venda nas condições aqui estabelecidas. \n1.\tDo Avalista. O Cliente apresenta como seu Avalista, nos termos da legislação civil brasileira, que também assina esse instrumento: \nNome Completo: \nCPF: \nEndereço de residência: \nE-mail:\nTelefone\/WhatsApp: \nData de Nascimento: \n2.\tDo Pagamento. O pagamento será realizado será realizado na forma, prazo e meio de pagamento dispostos no campo “Parcelas”.\n3.\tDo Título Executivo. O Cliente e o Avalista declaram expressamente o aceite de todas as duplicatas mercantis (boletos) emitidas para pagamento do pedido de venda, aceitando as expressamente como títulos executivos extrajudiciais.\n4.\tDa Inadimplência. A falta de pagamento de qualquer quantia devida, principal ou acessória, em seu estrito vencimento, obrigará o Cliente e seu Avalista ao pagamento de multa no percentual de 2% sobre o valor atualizado da parcela vencida e juros de mora de 1% ao mês pro rata die, tendo como índice de atualização monetária o INPC-IBGE. \na.\tIgualmente, a inadimplência de qualquer parcela, também, acarretará a imediata antecipação do vencimento das parcelas vincendas, tornando-se exigível todo o débito contra o Cliente e seu Avalista, sendo possível a tomada de qualquer medida executória, de protesto e negativação contra ambos (Cliente e Avalista), além da perda da garantia de produtos SDAMed. \n5.\tDa Entrega. A previsão para entrega do(s) produto(s) poderá(ão) sofrer alterações de acordo com a disponibilidade de estoque ou fluxo de importação\/fabricação deles.\n6.\tDa Destinação dos Produtos. Os produtos comercializados pela SDAMed são destinados exclusivamente ao uso veterinário, o uso em desconformidade com as instruções e orientações da SDAMED enseja a perda da garantia.\n7.\tDa Tolerância. Eventual tolerância ao descumprimento das condições aqui estipuladas será tido como ato de mera liberalidade, não se constituindo em precedente, novação ou renúncia a direitos.\n8.\tDa Declaração de Veracidade das Informações. O Cliente e Avalista declaram que as informações prestadas são verdadeiras e que, quando da venda para Pessoa Jurídica, o signatário possui poderes para representar a empresa, assumindo as implicações criminais e cíveis da prestação de informação falsa. \n9.\tDa Assinatura Eletrônica. As Partes, para todos os fins, reconhecem como válidas e com plena eficácia as assinaturas eletrônicas, na forma permitida pelo da Medida Provisória n.º 2.220-2\/01, com teor, valor e efeitos equivalentes àqueles efetuados presencialmente.\n10.\tDo Foro. Fica eleito o foro do endereço do Cliente para dirimir eventuais controvérsias.",
+        "observacoesInternas": "",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18539252548,
+                "codigo": "102722",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 6200,
+                "aliquotaIPI": 0,
+                "descricao": "SDA405 TCI - Bomba de Seringa Alvo Controlada Para Uso Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 16282407398
+                },
+                "comissao": {
+                    "base": 6200,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            },
+            {
+                "id": 18539252549,
+                "codigo": "98796",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 0,
+                "valor": 4650,
+                "aliquotaIPI": 0,
+                "descricao": "SDA403 - Bomba de Seringa Para Uso Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 4250765154
+                },
+                "comissao": {
+                    "base": 4650,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [
+            {
+                "id": 18429632834,
+                "dataVencimento": "2025-09-09",
+                "valor": 1095.98,
+                "observacoes": "Pix entrada",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 7171746
+                }
+            },
+            {
+                "id": 18429632835,
+                "dataVencimento": "2025-10-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632836,
+                "dataVencimento": "2025-11-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632837,
+                "dataVencimento": "2025-12-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632838,
+                "dataVencimento": "2026-01-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632839,
+                "dataVencimento": "2026-02-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632840,
+                "dataVencimento": "2026-03-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632841,
+                "dataVencimento": "2026-04-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632842,
+                "dataVencimento": "2026-05-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            },
+            {
+                "id": 18429632843,
+                "dataVencimento": "2026-06-05",
+                "valor": 1095.98,
+                "observacoes": "Boleto Santander",
+                "caut": "",
+                "formaPagamento": {
+                    "id": 2714
+                }
+            }
+        ],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 109.8,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 0,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15804871391,
+                    "servico": "Rodoviário",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 15596428300
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "data": {
+        "id": 23765465124,
+        "numero": 33895,
+        "numeroLoja": "",
+        "data": "2025-09-05",
+        "dataSaida": "2025-09-05",
+        "dataPrevista": "0000-00-00",
+        "totalProdutos": 3900,
+        "total": 3982,
+        "contato": {
+            "id": 12680411911,
+            "nome": "V K Z BERNARDINO Clínica Veterinária Ltda",
+            "tipoPessoa": "J",
+            "numeroDocumento": "19.795.891\/0001-48"
+        },
+        "situacao": {
+            "id": 11123,
+            "valor": 0
+        },
+        "loja": {
+            "id": 0
+        },
+        "numeroPedidoCompra": "",
+        "outrasDespesas": 0,
+        "observacoes": "",
+        "observacoesInternas": "Pedido em garantia referente ao pedido 33673\n\nVendedora colocou o modelo de bomba errado no pedido original.",
+        "desconto": {
+            "valor": 0,
+            "unidade": "REAL"
+        },
+        "categoria": {
+            "id": 430365130
+        },
+        "notaFiscal": {
+            "id": 0
+        },
+        "tributacao": {
+            "totalICMS": 0,
+            "totalIPI": 0
+        },
+        "itens": [
+            {
+                "id": 18539458010,
+                "codigo": "194",
+                "unidade": "UN",
+                "quantidade": 1,
+                "desconto": 9.3,
+                "valor": 3900,
+                "aliquotaIPI": 0,
+                "descricao": "SDA101 - Bomba de Infusão para Uso Veterinário",
+                "descricaoDetalhada": "",
+                "produto": {
+                    "id": 445969000
+                },
+                "comissao": {
+                    "base": 3900,
+                    "aliquota": 0,
+                    "valor": 0
+                }
+            }
+        ],
+        "parcelas": [],
+        "transporte": {
+            "fretePorConta": 0,
+            "frete": 82,
+            "quantidadeVolumes": 1,
+            "pesoBruto": 2,
+            "prazoEntrega": 0,
+            "contato": {
+                "id": 0,
+                "nome": ""
+            },
+            "etiqueta": {
+                "nome": "",
+                "endereco": "",
+                "numero": "",
+                "complemento": "",
+                "municipio": "",
+                "uf": "",
+                "cep": "",
+                "bairro": "",
+                "nomePais": ""
+            },
+            "volumes": [
+                {
+                    "id": 15804912000,
+                    "servico": "SEDEX CONTRATO AG",
+                    "codigoRastreamento": ""
+                }
+            ]
+        },
+        "vendedor": {
+            "id": 3001702858
+        },
+        "intermediador": {
+            "cnpj": "",
+            "nomeUsuario": ""
+        },
+        "taxas": {
+            "taxaComissao": 0,
+            "custoFrete": 0,
+            "valorBase": 0
+        }
+    }
+}
